@@ -1,1 +1,0 @@
-Place your own certificate images in this folder. Then edit js/data.js and set each certificate image field to e.g. assets/certificates/my-certificate.jpg.
